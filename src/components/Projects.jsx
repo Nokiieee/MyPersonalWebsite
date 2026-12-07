@@ -4,9 +4,30 @@ import mcdonaldsImg from "../assets/McDonalds.png";
 import quizReviewerImg from "../assets/QuizReviewer.png";
 import movieTrackerImg from "../assets/MovieTracker.jpg";
 import packlyImg from "../assets/Packly.jpg";
+import cafePosImg from "../assets/CafePOS.jpg";
+import wearlyImg from "../assets/Wearly.jpg";
 
 // An optional `status` shows as a badge over the screenshot (e.g. "In progress").
 const projects = [
+  {
+    image: cafePosImg,
+    imgClassName: "object-top",
+    title: "Cafe POS",
+    description:
+      "A touch-friendly point-of-sale app for a cafe. Cashiers sign in and build dine-in or take-out bills by category; admins manage the menu, review and void orders, and see sales summaries by day or date range.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
+    url: "https://cafee-pos.vercel.app/",
+  },
+  {
+    image: wearlyImg,
+    imgClassName: "object-top",
+    title: "Wearly",
+    status: "In progress",
+    description:
+      "An online apparel store for developers, selling tees, hoodies, and caps printed with programmer in-jokes. The storefront and category pages are live; the cart and Stripe test-mode checkout are next.",
+    tags: ["Next.js", "TypeScript", "Tailwind"],
+    url: "https://outfit-store-eight.vercel.app/",
+  },
   {
     image: movieTrackerImg,
     imgClassName: "object-center",
@@ -20,7 +41,6 @@ const projects = [
     image: packlyImg,
     imgClassName: "object-top",
     title: "Packly",
-    status: "In progress",
     description:
       "A travel companion that answers what you're doing, wearing, eating, and bringing today. Accounts and the packing checklist are live; outfit and food planners are next.",
     tags: ["Next.js", "TypeScript", "Supabase", "Tailwind"],
